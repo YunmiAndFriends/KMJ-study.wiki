@@ -1,7 +1,7 @@
 `<!DOCTYPE html>` : DOCument TYPE declaration
 `<HTML></>` : HyperText Markup Language -> 제일 바깥쪽 태그
 
-----------------부가적인정보`<head></>`-----------------
+----------------부가적인정보`<head></>`-----------------\n
 
 `<title></>` : 페이지 열었을 때 위에 뜨는 파일 이름
 `<meta charset="utf-8">` : 글씨깨짐 해결
