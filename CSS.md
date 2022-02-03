@@ -170,10 +170,10 @@ font-family : fontello; 로 적용시켜주고<br>
 show codes 체크 해제 해주면 아이콘 이름 나타나게 된다<br>
 `<i class="icon-github-1"></i>` -> font-family 적용 안해도 됨<br><br>
 
-#test:before{content:"s"} : test 클래스 문자 앞에 s 가 들어감
-     :after 도 가능
+#test:before{content:"s"} : test 클래스 문자 앞에 s 가 들어감<br>
+     :after 도 가능<br><br>
 
-animate-spin : 아이콘 회전
+animate-spin : 아이콘 회전<br>
 
 
 
